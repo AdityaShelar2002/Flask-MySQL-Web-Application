@@ -211,7 +211,7 @@ http://127.0.0.1:5000
 
 ``` mermaid
 flowchart TD
-    A[Developer] --> B[Connect to EC2]
+    A[Connect to EC2]
     B --> C[Upload Flask Project]
     C --> D[Install Dependencies]
     D --> E[Configure Environment & MySQL]
